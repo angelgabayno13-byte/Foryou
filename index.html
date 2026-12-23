@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Letter For Ayah ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <main class="container">
+        <div class="intro" id="intro">
+            <div class="rose">🥀</div>
+            <h1>A Little Something For You</h1>
+            <p>You have a letter waiting...</p>
+            <div class="envelope" onclick="openLetter()">
+                <div class="flap"></div>
+                <div class="letter-icon">💌</div>
+            </div>
+            <button onclick="openLetter()">Open Your Letter</button>
+        </div>
+
+        <div class="letter-container" id="letter">
+            <div class="paper">
+                <div class="rose">❤️</div>
+                <h2>Hi Bebe,</h2>
+
+                <p>
+                    I hope you know na I'm really interested in you.
+                    I like talking to you, knowing little things about you,
+                    and hearing about how your day went.
+                </p>
+
+                <p>
+                    I want to be someone na you can comfortably talk to
+                    about anything. I know na hindi madali ang manligaw
+                    because it takes patience and effort, pero I'm willing
+                    to do that.
+                </p>
+
+                <p>
+                    I don't want to make promises na hindi ko kayang panindigan.
+                    Instead, I want to show you how much I genuinely like you
+                    through my actions.
+                </p>
+
+                <p>
+                    I want to court you properly, respect your boundaries,
+                    and make you feel na hindi ka lang basta gusto,
+                    but someone na I truly want to pursue.
+                </p>
+
+                <p>
+                    I hope you won't get tired of letting me get to know you more.
+                </p>
+
+                <div class="ending">
+                    <p>With sincerity,</p>
+                    <span>❤️</span>
+                </div>
+            </div>
+
+            <button class="back-button" onclick="closeLetter()">
+                Close Letter
+            </button>
+        </div>
+
+        <div class="music-player">
+            <p>🎵 Playing something for you</p>
+            <h3>Kahapon</h3>
+            <p class="artist">Angela Ken</p>
+
+            <audio id="music" loop>
+                <source src="kahapon.mp3" type="audio/mpeg">
+            </audio>
+
+            <button id="musicButton" onclick="toggleMusic()">
+                ▶ Play Music
+            </button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
