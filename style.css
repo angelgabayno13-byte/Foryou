@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    padding: 25px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.intro h1 {
+    color: #d71935;
+    margin: 15px 0;
+    font-size: 29px;
+}
+
+.intro p {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.rose {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.envelope {
+    width: 180px;
+    height: 120px;
+    background: #9d1025;
+    margin: 30px auto;
+    position: relative;
+    cursor: pointer;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 25px #790b1b;
+    transition: 0.3s;
+}
+
+.envelope:hover {
+    transform: scale(1.08);
+}
+
+.flap {
+    position: absolute;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-left: 90px solid transparent;
+    border-right: 90px solid transparent;
+    border-top: 65px solid #e52a45;
+}
+
+.letter-icon {
+    font-size: 45px;
+    z-index: 1;
+}
+
+button {
+    background: #a80e28;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e21d40;
+    transform: scale(1.05);
+}
+
+.letter-container {
+    display: none;
+    margin-top: 25px;
+    animation: fadeIn 1s ease;
+}
+
+.paper {
+    background: #f5e8dc;
+    color: #292020;
+    padding: 30px 24px;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 0 30px #8f1025;
+    line-height: 1.8;
+}
+
+.paper h2 {
+    color: #a80e28;
+    margin-bottom: 20px;
+}
+
+.paper p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.ending {
+    text-align: right;
+    margin-top: 25px;
+    color: #a80e28;
+}
+
+.ending span {
+    font-size: 30px;
+}
+
+.back-button {
+    margin-top: 20px;
+}
+
+.music-player {
+    margin-top: 40px;
+    padding: 20px;
+    border: 1px solid #6e1424;
+    border-radius: 15px;
+    background: #151010;
+}
+
+.music-player p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.music-player h3 {
+    color: #e52a45;
+    margin-top: 12px;
+}
+
+.artist {
+    margin: 5px 0 15px;
+}
+
+.hearts span {
+    position: fixed;
+    bottom: -30px;
+    color: #e21d40;
+    animation: float 6s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
